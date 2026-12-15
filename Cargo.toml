@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/nexus-core", "crates/nexus-mcp", "src-tauri"]
+resolver = "2"
